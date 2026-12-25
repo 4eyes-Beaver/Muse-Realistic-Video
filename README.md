@@ -1,8 +1,8 @@
 # This little boy has never existed.
 
-[![A boy at a Christmas party looks up, amazed. Watch the full video with sound.](media/preview.gif)](media/jay-christmas.mp4)
+[![A boy at a Christmas party looks up, amazed. Watch the full video with sound.](media/preview.gif)](https://4eyes-beaver.github.io/Muse-Realistic-Video/)
 
-**[▶ Watch all 35 seconds with sound](media/jay-christmas.mp4)**
+**[▶ Watch all 35 seconds with sound](https://4eyes-beaver.github.io/Muse-Realistic-Video/)**
 
 His voice, his room, even his drawing. All AI, made with Muse Video 2.
 
@@ -55,4 +55,4 @@ Say that your video is AI, in the first line. Never use a real child's likeness.
 
 ## Licence
 
-The skill and prompts are [MIT](LICENSE). The video and preview in `media/` are shown as examples and are not covered by that licence. This is an unofficial fan clip. Spider-Man belongs to Marvel, and this project is not affiliated with or endorsed by Marvel or Meta.
+The skill and prompts are [MIT](LICENSE). The video and preview in `media/` and `docs/` are shown as examples and are not covered by that licence. This is an unofficial fan clip. Spider-Man belongs to Marvel, and this project is not affiliated with or endorsed by Marvel or Meta.
